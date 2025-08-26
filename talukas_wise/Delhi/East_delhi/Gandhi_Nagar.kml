@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Gandhi Nagar</name>
+
+  
+  <Style id="customRedStyle">
+    <LineStyle>
+      <color>ff0000ff</color> <!-- Opaque Red Border -->
+      <width>2.5</width>
+    </LineStyle>
+    <PolyStyle>
+      <fill>1</fill>
+      <color>330000ff</color> <!-- Semi-Transparent Red Fill -->
+    </PolyStyle>
+  </Style>
+
+  <!-- This is the Placemark for Gandhi Nagar, using your custom style -->
+  <Placemark>
+    <name>Gandhi Nagar</name>
+    <styleUrl>#customRedStyle</styleUrl>
+    <Polygon>
+      <outerBoundaryIs>
+        <LinearRing>
+          <coordinates>77.28053255675196,28.66722476703187 77.28634769326385,28.66063353081882 77.2863997669097,28.6604607147623 77.25620887287914,28.65236263897011 77.25602259408184,28.65260946157509 77.24669722478527,28.65998994015219 77.27305199479875,28.66800595413941 77.28053255675196,28.66722476703187
+        </LinearRing>
+      </outerBoundaryIs>
+    </Polygon>
+  </Placemark>
+</Document>
+</kml>

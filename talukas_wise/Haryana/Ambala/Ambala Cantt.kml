@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Ambala Cantt</name>
+
+  
+  <Style id="customRedStyle">
+    <LineStyle>
+      <color>ff0000ff</color> <!-- Opaque Red Border -->
+      <width>2.5</width>
+    </LineStyle>
+    <PolyStyle>
+      <fill>1</fill>
+      <color>330000ff</color> <!-- Semi-Transparent Red Fill -->
+    </PolyStyle>
+  </Style>
+
+  <!-- This is the Placemark for Ambala Cantt, using your custom style -->
+  <Placemark>
+    <name>Ambala Cantt</name>
+    <styleUrl>#customRedStyle</styleUrl>
+    <Polygon>
+      <outerBoundaryIs>
+        <LinearRing>
+          <coordinates>76.79805810425081,30.41733523217921 76.8224128075291,30.41254026575092 76.8474190567386,30.43820208144171 76.85744932979148,30.41736485641778 76.88157908825353,30.40924947727033 76.89940221560344,30.36003886178141 76.87974990060142,30.32594723422175 76.88828941799125,30.30891069728374 76.86816632145162,30.28965599836963 76.83694122968453,30.29504492169539 76.80179841823207,30.31781927344217 76.79419538684695,30.38633311175645 76.79805810425081,30.41733523217921</coordinates>
+        </LinearRing>
+      </outerBoundaryIs>
+    </Polygon>
+  </Placemark>
+</Document>
+</kml>
